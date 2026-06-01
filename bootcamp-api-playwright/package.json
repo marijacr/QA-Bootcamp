@@ -1,0 +1,21 @@
+{
+  "name": "bootcamp-api-playwright",
+  "version": "1.0.0",
+  "description": "QA Bootcamp - API Testing with Playwright (starter repo)",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "report": "playwright show-report"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.ibm.com/IBM-iX-DACH/bootcamp-api-playwright.git"
+  },
+  "keywords": [],
+  "devDependencies": {
+    "@playwright/test": "^1.59.1",
+    "@types/node": "^25.6.0"
+  }
+}
